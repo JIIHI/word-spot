@@ -11,22 +11,22 @@ Word Spot is a desktop app for **Mac and Windows**.
 
 ## Download
 
-Ready-made apps are built automatically by GitHub Actions:
+Download the latest version from the
+**[Releases page](https://github.com/JIIHI/word-spot/releases/latest)**:
 
-1. Open the repository's **Actions** tab and click the latest **Build apps** run.
-2. Under **Artifacts**, download one of:
-   * `WordSpot-mac-AppleSilicon` (Macs with an M1 chip or newer)
-   * `WordSpot-mac-Intel` (older Macs)
-   * `WordSpot-windows`
-3. Unzip it.
+1. Under **Assets**, pick one:
+   * `WordSpot-mac-AppleSilicon.zip` (Macs with an M1 chip or newer)
+   * `WordSpot-mac-Intel.zip` (older Macs)
+   * `WordSpot-windows.zip`
+2. Unzip it.
    * **Mac:** drag *Word Spot* into Applications. The first time, **right-click
      the app and choose Open**, then click Open again. This is needed because
      the app isn't signed with a paid Apple developer certificate.
    * **Windows:** open the *Word Spot* folder and run *Word Spot.exe*. If
      SmartScreen shows a warning, click *More info*, then *Run anyway*.
 
-When a version tag such as `v1.0.0` is pushed, the same files are attached
-to a GitHub Release, which gives a simpler download link to share.
+The apps are built by GitHub Actions. Pushing a version tag such as `v1.1.0`
+makes a new release.
 
 ## What it does
 
